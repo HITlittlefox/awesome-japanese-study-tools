@@ -1,12 +1,14 @@
 # 欧路词典在线辞典
 
+> **图片说明**：本文原有的截图托管在作者的对象存储（`markdoen-*.cos.ap-nanjing.myqcloud.com`），该地址已整体失效，图床上的 18 张图无法恢复。需要看图的话，请前往带图的原文备份：[知乎](https://zhuanlan.zhihu.com/p/571025834)／[语雀](https://www.yuque.com/noheartpen/pm4130/shhg25)。
+
 这里介绍一种不太一样的欧路词典使用方法，即「在线词典」这个功能——不用专门切到浏览器再去输一遍自己要查的词，而是借助软件本身实现输入的过程。
 
 不过与使用离线词典相比，欧路这个功能一些不完善的地方：既不能高亮划重点记笔记（倒是可以通过制卡和导出来曲线救国），也不能分享链接，查到有意思的信息只能靠截图记录……
 
 MOJi的在线词典功能虽然更鸡肋，但交互设计确实要好得多，只是可惜官方已经明确表态不会再跟进、维护这一功能……
 
-另外，GoldenDic、[EBWin4](http://ebstudio.info/manual/EBWin4/EBWin4.html)、[DictTango](https://forum.freemdict.com/t/topic/2354/1149)等软件都是有类似的功能，但它们的规则都稍有不同，而且普遍优化都不如欧路词典，实际体验比较差，有需要的同学可以自己动手。
+另外，GoldenDic、[EBWin4](https://ebstudio.info/manual/EBWin4/EBWin4.html)、[DictTango](https://forum.freemdict.com/t/topic/2354/1149)等软件都是有类似的功能，但它们的规则都稍有不同，而且普遍优化都不如欧路词典，实际体验比较差，有需要的同学可以自己动手。
 
 # 操作
 
@@ -32,7 +34,7 @@ MOJi的在线词典功能虽然更鸡肋，但交互设计确实要好得多，�
 
 # 词典网站推荐
 
-按照个人使用频率推荐，如果想知道更多的词典网站，可以关注作者的[awesome_japanese_study_tools](https://github.com/NoHeartPen/awesome_japanese_study_tools)项目，除了词典网站外，也会不定期更新日语学习相关网站和各种工具。
+按照个人使用频率推荐，如果想知道更多的词典网站，可以关注作者的[awesome-japanese-study-tools](https://github.com/NoHeartPen/awesome-japanese-study-tools)项目，除了词典网站外，也会不定期更新日语学习相关网站和各种工具。
 
 ## 日中词典
 
@@ -264,9 +266,9 @@ MOJi的在线词典功能虽然更鸡肋，但交互设计确实要好得多，�
 
 # 项目说明
 
-本文是[awesome_japanese_study_tools](https://github.com/NoHeartPen/awesome_japanese_study_tools)项目的文章，基于[CC-BY-NC-SA：署名-非商业性使用-相同方式共享](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh)许可，非商业转载请注明出处，禁止任何商业性质的转载。
+本文是[awesome-japanese-study-tools](https://github.com/NoHeartPen/awesome-japanese-study-tools)项目的文章，基于[CC-BY-NC-SA：署名-非商业性使用-相同方式共享](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh)许可，非商业转载请注明出处，禁止任何商业性质的转载。
 
-注：本文在如下网站有备份，如果有问题请尽量到[Github项目](https://github.com/NoHeartPen/awesome_japanese_study_tools)处或通过邮箱 <NoHeartPen@outlook.com> 留言反馈，也非常欢迎大家补充各种可以添加到欧路词典的词典网站:)
+注：本文在如下网站有备份，如果有问题请尽量到[Github项目](https://github.com/NoHeartPen/awesome-japanese-study-tools)处或通过邮箱 <NoHeartPen@outlook.com> 留言反馈，也非常欢迎大家补充各种可以添加到欧路词典的词典网站:)
 
 [有什么好用的日语词典软件？ - NoHeartPen的回答 - 知乎](https://www.zhihu.com/question/37052233/answer/2015870761)
 

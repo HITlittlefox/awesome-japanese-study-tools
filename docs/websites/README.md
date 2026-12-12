@@ -2,11 +2,13 @@
 
 [语雀](https://www.yuque.com/noheartpen/pm4130/shhg25)
 [知乎](https://zhuanlan.zhihu.com/p/571025834)
-[Github](https://github.com/NoHeartPen/awesome_japanese_study_tools/blob/master/websites/README.md)
+[Github](https://github.com/NoHeartPen/awesome-japanese-study-tools/blob/master/docs/websites/README.md)
 
 # 辞典类
 
 这个太多了，单独列在其他文章。
+
+- [欧路词典在线辞典](./eudic_handbook_for_japanese.md)：不用切到浏览器，直接借欧路词典接入各类在线辞典的用法说明。
 
 # 读
 
@@ -313,4 +315,4 @@ JLPT Read：面向日语学习者的 JLPT N5–N1 分级阅读网站（同时提
 
 感谢 Ta 们的无私分享:)
 
-这篇文章是[awesome_japanese_study_tools](https://github.com/NoHeartPen/awesome_japanese_study_tools)项目的文章，如果你发现错别字或者想为这个文章添砖加瓦，欢迎提交 issue，或者通过 <NoHeartPen@outlook.com> 与我联系。
+这篇文章是[awesome-japanese-study-tools](https://github.com/NoHeartPen/awesome-japanese-study-tools)项目的文章，如果你发现错别字或者想为这个文章添砖加瓦，欢迎提交 issue，或者通过 <NoHeartPen@outlook.com> 与我联系。

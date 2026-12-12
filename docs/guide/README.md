@@ -1,12 +1,14 @@
 # 日语学习教程
 
-[记住，你永远也没法学会外语](https://l-m-sherlock.github.io/ZhiHuArchive/564422318.html)：无论你是正在学语言，或是有学好一门外语的想法但尚未下定决心，我都建议你认真地读这篇文章，这也许可以帮助你少走几年语言学习的弯路。
+[记住，你永远也没法学会外语](./thoughts-memo-zhihu-564422318.md)：无论你是正在学语言，或是有学好一门外语的想法但尚未下定决心，我都建议你认真地读这篇文章，这也许可以帮助你少走几年语言学习的弯路。（[原帖](https://l-m-sherlock.github.io/ZhiHuArchive/564422318.html)，转载自 Thoughts Memo 汉化组）
 
-[从 0 开始学外语：Refold 路线图（简化版）](https://l-m-sherlock.github.io/ZhiHuArchive/585666622.html)：外语学习的阶段展望与大致规划。有时间的话，建议阅读 [详细版](https://l-m-sherlock.github.io/ZhiHuArchive/671671625.html)。
+[Refold 路线图（2026 新版中译）](./refoldUpdated1212/README.md)：外语学习的阶段展望与大致规划，按 Refold 官网现行的 Phase 0–7 结构重译，共 30 篇。知乎上的旧版译文（[简化版](https://l-m-sherlock.github.io/ZhiHuArchive/585666622.html)／[详细版](https://l-m-sherlock.github.io/ZhiHuArchive/671671625.html)）对应的是 Refold 已废弃的 Stage 0–4 结构，内容已过期，仅作留存，请以上面的新版为准。
 
 [TheMoeWay](https://learnjapanese.moe/)：日语学习的详细规划和资源汇总。[这里](https://zhuanlan.zhihu.com/p/2005777505055967011)有中文版。
 
+<!-- 链接失效（飞书 wiki 返回 404），待作者提供新地址后再恢复
 [基于二语习得理论的日语学习指南(WIP)](https://eaa9gdwuyv7.feishu.cn/wiki/YeOSwsG7giLuQxkcDFscUXVZn2f)：基于 Refold 和 TheMoeWay 社区的分享，补充了大量对中国学习者非常有用的内容。
+-->
 
 [Tatsumoto's guide to learning Japanese](https://tatsumoto.neocities.org/)：「A truly explosive approach to learning Japanese. Everything you need for your language study. Click here to start reading our Table of Contents! And if you feel lost and need help, you can also join our community.」
 

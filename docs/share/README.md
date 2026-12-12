@@ -32,7 +32,9 @@
 
 ## 日语字幕组
 
+<!-- 原链接 https://www.haruhana.org/posts/349.html 已 404，文章疑似撤下，待找到新地址再恢复
 [民间字幕组的翻译质量（24 年 10 月）](https://www.haruhana.org/posts/349.html) 「字幕组译制的诸多作品，其翻译质量有高有低，以作品为单位进行评价姑且可行；可若要以组为单位进行评价，则实在困难。」
+-->
 
 [萝莉工坊五周年纪念公告](https://share.dmhy.org/topics/view/599634_LoliHouse_LoliHouse_5th_Anniversary_Announcement.html) 「显然大版权时代的日本动画分享圈早已不复5—10年前“沉舟侧畔千帆过，病树前头万木春”的繁荣，“十组同开一坑”式的“勃勃生机，万物竞发”的时代大潮或许再难得一见，但尚存字幕组的辛勤劳动依然能维持细水长流，观众们仍有机会欣赏老树新芽之景。」
 
@@ -48,7 +50,9 @@
 
 [如何优雅地啃日语生肉（Galgame）](https://oscarcx.com/japanese/jp-galgame-setup.html)：「个人认为，N3学完之后开始接触生肉会比较合适，此时大部分常用语法已经掌握，并且单词量最少有4000。如果你也到了N3水平，那么恭喜🎉，可以继续往下看了。」
 
+<!-- 原链接 https://oscarcx.com/japanese/jp-galgame-milestone.html 已 404，站点只剩「如何优雅地啃日语生肉」一篇
 [Galgame 日语生肉记录](https://oscarcx.com/japanese/jp-galgame-milestone.html)：「游戏时间是自己手动打卡统计，包括花在这个游戏上的所有时间（阅读，查单词语法，制作单词卡等）。「プレイ時間」统计图使用 matplotlib 绘制。」
+-->
 
 [关于我一年不到速通N1这件事——基于啃生肉galgame的日语学习攻略](https://galgame.dev/topic/639/%E5%85%B3%E4%BA%8E%E6%88%91%E4%B8%80%E5%B9%B4%E4%B8%8D%E5%88%B0%E9%80%9F%E9%80%9An1%E8%BF%99%E4%BB%B6%E4%BA%8B-%E5%9F%BA%E4%BA%8E%E5%95%83%E7%94%9F%E8%82%89galgame%E7%9A%84%E6%97%A5%E8%AF%AD%E5%AD%A6%E4%B9%A0%E6%94%BB%E7%95%A5)：「本文生草标题下可能包含以下内容：1.  通用的语言学习理论 2.galgame作为教材的优势 3.对接理论的使用实例 4. 实例中用到的工具 5. 由易到难的生肉进阶路 6. 实践中可能会遇到的问题（Q&A）7. 致谢」
 
@@ -58,7 +62,9 @@
 
 #### 【简体・繁體中文】【egg rolls】JLPT N1～N5 一万词（含语音、例句）v3
 
+<!-- 原 V2EX 主题 https://v2ex.com/t/1015472 已 404（帖子被删），卡组仍在下方引用
 [分享自制的 JLPT（日语能力考试）N1～ N5 词汇 Anki 卡组](https://v2ex.com/t/1015472)：
+-->
 
 > 包含约 13000 个 N1 ～ N5 的单词（其中约 3000 个为 N1 扩展词汇，包括一些生僻词）
 >

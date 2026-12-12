@@ -60,9 +60,9 @@
 
 再提下欧路的在线词典，详细的操作步骤在[eudic_handbook_for_japanese](../websites/eudic_handbook_for_japanese.md)
 
-### [EBPocket](http://ebstudio.info/manual/EBPocket_android/)
+### [EBPocket](https://ebstudio.info/manual/EBPocket_android/)
 
-作者提供了免 Google 框架的免费版本的 APK 文件：[EBPocket.apk](http://ebstudio.info/download/ebpocket/1_15_0/EBPocket.apk)，但是这个非常旧了，虽然能用，但是不能加载太多的词典。
+作者提供了免 Google 框架的免费版本的 APK 文件：[EBPocket.apk](https://ebstudio.info/download/ebpocket/1_15_0/EBPocket.apk)，但是这个非常旧了，虽然能用，但是不能加载太多的词典。
 
 词典资源可以参考[【资源分享】史上最强词典 EBPocket 安装教程+24G 词典资源免费放送](https://mp.weixin.qq.com/s/RYUHtLszaD6I7enp518L-g)和知乎这个回答
 
@@ -113,7 +113,7 @@ Android 8.0 及以上。应用界面支持中英文。暂不开源。
 
 不想折腾、愿意付费的用户的首选，但注意欧路词典不能加载 EBWin 格式的词典。
 
-### [EBWin](http://ebstudio.info/manual/EBWin4/EBWin4.html)
+### [EBWin](https://ebstudio.info/manual/EBWin4/EBWin4.html)
 
 免费，不支持云同步笔记和查词记录；
 
@@ -155,11 +155,13 @@ Android 8.0 及以上。应用界面支持中英文。暂不开源。
 
 还行，闲逛时也能学点日语，不过只能在浏览器内使用
 
-### [rikaikun](https://github.com/melink14/rikaikun) 和 [Yomichan](https://foosoft.net/projects/yomichan/)
+### [rikaikun](https://github.com/melink14/rikaikun) 和 [Yomitan](https://yomitan.wiki/)
 
 由于都是国外开发者开发，所以干脆放在一起说。
 
-上手难度都比较大，作者也没怎么仔细研究，只是简单体验了下。由于是专门为了日语学习而设计，所以有些细节做得比沙拉查词好: 比如 Yomichan 除了可以与 Anki 搭配，还可以导入 EBwin 格式的词典，对于动词活用变形也有一定的支持。
+上手难度都比较大，作者也没怎么仔细研究，只是简单体验了下。由于是专门为了日语学习而设计，所以有些细节做得比沙拉查词好: 比如 Yomitan 除了可以与 Anki 搭配，还可以导入 EBwin 格式的词典，对于动词活用变形也有一定的支持。
+
+> **注**：Yomitan 的前身是 Yomichan，原作者已于 2023 年停止开发，社区的 fork 版 [Yomitan](https://github.com/yomidevs/yomitan) 接续维护至今。网上大多数 Yomichan 教程仍然适用，装扩展时请认准 Yomitan。
 
 ### [Tomoshi 取词扩展](https://tomoshi.app/extensions/)
 
